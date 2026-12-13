@@ -1,0 +1,77 @@
+name: build-and-run
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Seed project files
+        env:
+          TARBALL: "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"
+        run: |
+          if [ ! -f app/build.gradle.kts ]; then
+            printf '%s' "$TARBALL" | base64 -d > /tmp/p.tgz
+            tar xzf /tmp/p.tgz -C .
+            git config user.name "100 Software CI"
+            git config user.email "ci@100software.invalid"
+            git add -A
+            git commit -m "seed: native app shell (Kotlin + Compose)"
+            git push
+          fi
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: '8.7'
+      - name: Android SDK packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager "platforms;android-34" "build-tools;34.0.0" > /dev/null
+      - name: Build debug APK
+        run: gradle assembleDebug --no-daemon --console=plain
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Boot emulator, install, screenshot
+        uses: ReactiveCircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: |
+            set -x
+            adb install -r app/build/outputs/apk/debug/app-debug.apk
+            mkdir -p shots
+            adb shell am start -W -n com.hundredsoftware.app/.MainActivity
+            sleep 12
+            adb exec-out screencap -p > shots/01-cold-boot.png
+            adb shell am force-stop com.hundredsoftware.app
+            sleep 3
+            adb shell am start -W -n com.hundredsoftware.app/.MainActivity
+            sleep 10
+            adb exec-out screencap -p > shots/02-restart.png
+            adb shell dumpsys package com.hundredsoftware.app | grep -E "versionName|versionCode" | head -4 > shots/version.txt || true
+            ls -la shots
+      - name: Publish screenshots
+        run: |
+          git config user.name "100 Software CI"
+          git config user.email "ci@100software.invalid"
+          git add shots
+          git commit -m "ci: emulator screenshots" || true
+          git push || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: emulator-shots
+          path: shots
