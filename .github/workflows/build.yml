@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Apply project snapshot
         env:
-          TARBALL: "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"
+          TARBALL: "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"
         run: |
           set -euxo pipefail
           printf '%s' "$TARBALL" | base64 -d > /tmp/p.tgz
@@ -40,6 +40,12 @@ jobs:
             yes | "$SM" --licenses > /dev/null || true
             "$SM" "platforms;android-34" "build-tools;34.0.0" || true
           fi
+      - name: Fetch app font
+        run: |
+          set -euxo pipefail
+          mkdir -p app/src/main/res/font
+          curl -sSL -o app/src/main/res/font/plus_jakarta_sans.ttf "https://github.com/google/fonts/raw/main/ofl/plusjakartasans/PlusJakartaSans%5Bwght%5D.ttf"
+          ls -la app/src/main/res/font
       - name: Build debug APK
         run: |
           set -euxo pipefail
@@ -61,22 +67,40 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: |
             set -x
-            adb shell settings put global policy_control immersive.full=*
             adb shell svc power stayon true
             adb install -r app/build/outputs/apk/debug/app-debug.apk
             mkdir -p shots
             adb shell am start -W -n com.noorsoftware.app/.MainActivity
             sleep 12
             adb exec-out screencap -p > shots/01-home.png
+            PID1=$(adb shell pidof com.noorsoftware.app | tr -d '\r')
             adb shell am force-stop com.noorsoftware.app
             sleep 3
             adb shell am start -W -n com.noorsoftware.app/.MainActivity
             sleep 10
             adb exec-out screencap -p > shots/02-home-after-restart.png
-            adb shell dumpsys package com.noorsoftware.app | grep -E "versionName|versionCode" | head -4 > shots/version.txt || true
+            PID2=$(adb shell pidof com.noorsoftware.app | tr -d '\r')
+            {
+              echo "pid before force-stop: $PID1"
+              echo "pid after relaunch:    $PID2"
+              if [ -n "$PID1" ] && [ -n "$PID2" ] && [ "$PID1" != "$PID2" ]; then echo "RESULT: fresh process, no saved screen restored"; else echo "RESULT: FAILED - same process or no pid"; exit 1; fi
+              adb shell dumpsys package com.noorsoftware.app | grep -E "versionName|versionCode" | head -4
+            } > shots/restart-proof.txt
+            cat shots/restart-proof.txt
             ls -la shots
-      - name: Publish screenshots
+      - name: Crop system bars and publish
         run: |
+          set -euxo pipefail
+          python3 -m pip install --quiet pillow
+          python3 - <<'PY'
+          from PIL import Image
+          import glob
+          for f in sorted(glob.glob('shots/*.png')):
+              im = Image.open(f)
+              w, h = im.size
+              im.crop((0, int(h * 0.037), w, int(h * 0.955))).save(f)
+              print('cropped', f, Image.open(f).size)
+          PY
           git config user.name "NOOR Software CI"
           git config user.email "ci@noorsoftware.invalid"
           git add shots
