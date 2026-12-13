@@ -12,13 +12,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Apply project snapshot
         env:
-          TARBALL: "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"
+          TARBALL: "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"
         run: |
           set -euxo pipefail
           printf '%s' "$TARBALL" | base64 -d > /tmp/p.tgz
           tar xzf /tmp/p.tgz -C .
-          git config user.name "100 Software CI"
-          git config user.email "ci@100software.invalid"
+          git config user.name "NOOR Software CI"
+          git config user.email "ci@noorsoftware.invalid"
           git add -A
           if git diff --cached --quiet; then echo "no source change"; else git commit -m "source snapshot"; git push; fi
       - uses: actions/setup-java@v4
@@ -34,15 +34,12 @@ jobs:
       - name: Android SDK
         run: |
           set -x
-          echo "ANDROID_HOME=${ANDROID_HOME:-unset}"
           SM=$(command -v sdkmanager || true)
           if [ -z "$SM" ]; then SM=$(ls ${ANDROID_HOME:-/usr/local/lib/android/sdk}/cmdline-tools/*/bin/sdkmanager 2>/dev/null | head -1); fi
-          echo "sdkmanager=$SM"
           if [ -n "$SM" ]; then
             yes | "$SM" --licenses > /dev/null || true
             "$SM" "platforms;android-34" "build-tools;34.0.0" || true
           fi
-          ls ${ANDROID_HOME:-/usr/local/lib/android/sdk}/platforms || true
       - name: Build debug APK
         run: |
           set -euxo pipefail
@@ -64,22 +61,24 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: |
             set -x
+            adb shell settings put global policy_control immersive.full=*
+            adb shell svc power stayon true
             adb install -r app/build/outputs/apk/debug/app-debug.apk
             mkdir -p shots
-            adb shell am start -W -n com.hundredsoftware.app/.MainActivity
+            adb shell am start -W -n com.noorsoftware.app/.MainActivity
             sleep 12
-            adb exec-out screencap -p > shots/01-cold-boot.png
-            adb shell am force-stop com.hundredsoftware.app
+            adb exec-out screencap -p > shots/01-home.png
+            adb shell am force-stop com.noorsoftware.app
             sleep 3
-            adb shell am start -W -n com.hundredsoftware.app/.MainActivity
+            adb shell am start -W -n com.noorsoftware.app/.MainActivity
             sleep 10
-            adb exec-out screencap -p > shots/02-restart.png
-            adb shell dumpsys package com.hundredsoftware.app | grep -E "versionName|versionCode" | head -4 > shots/version.txt || true
+            adb exec-out screencap -p > shots/02-home-after-restart.png
+            adb shell dumpsys package com.noorsoftware.app | grep -E "versionName|versionCode" | head -4 > shots/version.txt || true
             ls -la shots
       - name: Publish screenshots
         run: |
-          git config user.name "100 Software CI"
-          git config user.email "ci@100software.invalid"
+          git config user.name "NOOR Software CI"
+          git config user.email "ci@noorsoftware.invalid"
           git add shots
           git commit -m "ci: emulator screenshots" || true
           git push || true
