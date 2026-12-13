@@ -5,10 +5,10 @@ plugins {
 }
 
 android {
-    namespace = "com.hundredsoftware.app"
+    namespace = "com.noorsoftware.app"
     compileSdk = 34
     defaultConfig {
-        applicationId = "com.hundredsoftware.app"
+        applicationId = "com.noorsoftware.app"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
